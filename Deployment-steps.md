@@ -20,6 +20,23 @@ This creates the API endpoints and schedules the datasync job for the environmen
 * Restrict access to data warehouse SG for Lambdas and for Metabase and from current IP and for data sync instances. Nothing else is allowed to touch data warehouse DB.
 * Apply table/view updates to the relevant schema for Cliniko data.
 
+## Stripe
+* Create the Stripe customer and add ID to Account
+* Apply discount voucher
+* Subscribe to Access
+
+## Xero
+* Create Xero contacts and add ID to Account
+
+## Cliniko
+* Create Cliniko links to accounts
+
+## Data sync
+* Create DataSync links to accounts - retain existing db usernames
+
+## Metabase
+* Create Metabase links to accounts
+
 ## Upload Chrome extension
 * Ensure the correct version is in the manifest - dev/test/prod. This dictates which set of env vars will be loaded.
 * Once uploaded, wait for publishing.
@@ -31,3 +48,5 @@ This creates the API endpoints and schedules the datasync job for the environmen
 ## Activate DataSync cron
 * Need to ensure that this will run correctly and as anticipated.
 * Deploy to TEST and watch for a few days. Any errors should be auto-emailed to admin.
+
+_Send emails to all concerned_
