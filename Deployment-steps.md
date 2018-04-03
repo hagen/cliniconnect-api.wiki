@@ -17,6 +17,7 @@ This creates the API endpoints and schedules the datasync job for the environmen
 * Ensure that all *master_<stage>* users can access Aurora, and that they can create/change users. Basically, make sure permissions are same as *master_dev*
 * Create all DataAccess accounts for Accounts. Update passwords to match what's in Aurora already. Consult Dropbox files for these, or just reset. If you reset, be sure to reset Metabase data sources too.
 * Restrict access to data warehouse SG for Lambdas and for Metabase and from current IP and for data sync instances. Nothing else is allowed to touch data warehouse DB.
+* Apply table/view updates to the relevant schema for Cliniko data.
 
 ## Upload Chrome extension
 * Ensure the correct version is in the manifest - dev/test/prod. This dictates which set of env vars will be loaded.
