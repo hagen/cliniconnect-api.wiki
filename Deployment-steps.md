@@ -3,6 +3,7 @@
 * sls deploy --stage <stage>
 
 ## To migrate users into the app (from old infra), follow these steps:
+* Ensure all Auth0 client settings are the same as per DEV
 * Take a list of all users currently in the DB, including their accounts and user profiles (+ Auth0 id)
 * Recreate all accounts in Dynamo, with minimum properties (check the model for these). Use shortid to generate some Ids.
 * Recreate all users in Dynamo, with minimum properties (check the model for these). Ensure each user has the correct account Id. Designate one user as account owner.
