@@ -41,6 +41,7 @@ This creates the API endpoints and schedules the datasync job for the environmen
 * Ensure the correct version is in the manifest - dev/test/prod. This dictates which set of env vars will be loaded.
 * Ensure correct env referenced in index.html
 * Once uploaded, wait for publishing.
+* Add the extension ID to Auth0 allowed callbacks.
 
 ## Deploy App
 * Cliniconnect app also needs to be deployed to S3. Run gulp, after updating deployment bucket.
