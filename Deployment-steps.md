@@ -39,6 +39,7 @@ This creates the API endpoints and schedules the datasync job for the environmen
 
 ## Upload Chrome extension
 * Ensure the correct version is in the manifest - dev/test/prod. This dictates which set of env vars will be loaded.
+* Ensure correct env referenced in index.html
 * Once uploaded, wait for publishing.
 
 ## Deploy App
